@@ -41,8 +41,18 @@ Ein Update geht auch von Hand: einfach das neue Setup herunterladen und ausführ
 
 ## Rückmeldungen
 
-Fehler, Fragen und Wünsche bitte direkt an Lukas – so wie mit dir abgemacht (Mail oder Telefon).
-Am meisten hilft: was du gemacht hast, was passiert ist und ein Bildschirmfoto.
+Fehler, Fragen und Wünsche am einfachsten direkt im Hofjournal melden: **Hilfe & Quellen** oder
+**Einstellungen → Über → «Rückmeldung senden»** (auch als Link unten auf jeder Seite). Art wählen, kurz beschreiben, dann:
+
+- **Auf GitHub melden** – öffnet das passende Formular im privaten Repository für Rückmeldungen
+  ([lukasw99/hofjournal-rueckmeldungen](https://github.com/lukasw99/hofjournal-rueckmeldungen/issues)), schon ausgefüllt mit Version, Seite, Windows-Version
+  und Bildschirmgrösse. Dafür braucht es ein kostenloses GitHub-Konto und eine Einladung – bitte bei Lukas bzw. per Mail anfragen.
+- **Per Mail senden** – öffnet dein Mailprogramm mit den gleichen Angaben an **[hofjournal@gmail.com](mailto:hofjournal@gmail.com)**.
+  Ohne Mailprogramm: «Text kopieren» und in eine Mail einfügen.
+
+Am meisten hilft: was du gemacht hast, was passiert ist und ein Bildschirmfoto (Windows + Shift + S).
+**Bildschirmfotos vor dem Anhängen auf heikle Angaben prüfen** (Namen, Adressen, Beträge). Das Hofjournal schickt nie
+automatisch Betriebsdaten mit – nur das, was du ins Fenster schreibst, und die Angaben zu Version und Bildschirm.
 
 ## Hinweis
 
