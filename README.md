@@ -1,6 +1,8 @@
+<img src="feldfuchs_256.png" alt="Feldfuchs" width="128" align="right">
+
 # Feldfuchs – Download
 
-Das **Feldfuchs** ist ein Betriebsprogramm für Schweizer Landwirtschaftsbetriebe: Arbeiten erfassen, Feldkalender,
+**Feldfuchs** ist ein Betriebsprogramm für Schweizer Landwirtschaftsbetriebe: Arbeiten erfassen, Feldkalender,
 Pflanzenschutz, Düngung und Nährstoffbilanz, Anbauplan, Lager, Maschinen, Lohnarbeit, Rechnungen, Kontrollmappe und mehr.
 
 - läuft ganz auf deinem Windows-PC – ohne Konto, ohne Abo, ohne Cloud
