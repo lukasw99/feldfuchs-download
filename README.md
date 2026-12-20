@@ -32,17 +32,17 @@ Später startest du es über das Startmenü oder die Verknüpfung auf dem Deskto
 
 Das Hofjournal schaut einmal pro Tag beim Start hier nach, ob es eine neuere Version gibt. Dabei werden **keine Daten**
 mitgeschickt. Gibt es eine, erscheint auf der Startseite «Update auf Version … verfügbar». Unter
-Einstellungen → Über siehst du die Änderungen und klickst auf **Jetzt installieren**: Das Hofjournal macht auf Wunsch
+⚙ Einstellungen → Programm siehst du die Änderungen und klickst auf **Jetzt installieren**: Das Hofjournal macht auf Wunsch
 zuerst eine Sicherung, lädt das Setup, prüft die Prüfsumme und installiert über die bestehende Version.
 Programm- und Datenordner bleiben gleich, deine Daten bleiben erhalten. Installiert wird nie ohne deinen Klick;
-die Suche lässt sich unter Einstellungen → Über ausschalten.
+die Suche lässt sich unter ⚙ Einstellungen → Programm ausschalten.
 
 Ein Update geht auch von Hand: einfach das neue Setup herunterladen und ausführen.
 
 ## Rückmeldungen
 
 Fehler, Fragen und Wünsche am einfachsten direkt im Hofjournal melden: **Hilfe & Quellen** oder
-**Einstellungen → Über → «Rückmeldung senden»** (auch als Link unten auf jeder Seite). Art wählen, kurz beschreiben, dann:
+**⚙ Einstellungen → Programm → «Rückmeldung senden»** (auch als Link unten auf jeder Seite). Art wählen, kurz beschreiben, dann:
 
 - **Auf GitHub melden** – öffnet das passende Formular im privaten Repository für Rückmeldungen
   ([lukasw99/hofjournal-rueckmeldungen](https://github.com/lukasw99/hofjournal-rueckmeldungen/issues)), schon ausgefüllt mit Version, Seite, Windows-Version
@@ -54,9 +54,26 @@ Am meisten hilft: was du gemacht hast, was passiert ist und ein Bildschirmfoto (
 **Bildschirmfotos vor dem Anhängen auf heikle Angaben prüfen** (Namen, Adressen, Beträge). Das Hofjournal schickt nie
 automatisch Betriebsdaten mit – nur das, was du ins Fenster schreibst, und die Angaben zu Version und Bildschirm.
 
+## Datenschutz
+
+- **Deine Betriebsdaten** bleiben auf deinem PC bzw. im Datenordner, den du wählst. Der Herausgeber hat keinen Zugriff darauf.
+  Keine Statistik, keine Nutzungsdaten, keine automatischen Fehlerberichte.
+- **Ins Internet geht nur:** fürs Wetter die genauen Koordinaten des Hofs bzw. der gewählten Parzelle an Open-Meteo
+  (abschaltbar); Kartenausschnitt, Adresse oder BUR-Nr. an geo.admin.ch (Bund); Abruf des PSM-Verzeichnisses und des
+  Kulturkatalogs beim Bund; einmal am Tag die Update-Prüfung hier bei GitHub (ohne Daten, abschaltbar).
+- **Rückmeldungen** nur, wenn du sie selbst schickst. GitHub (Microsoft) und Gmail (Google) sind Dienste aus den USA;
+  die Übermittlung stützt sich auf das Swiss-US Data Privacy Framework (beide Firmen nehmen teil).
+  Verantwortlich: Lukas Wanner, [hofjournal@gmail.com](mailto:hofjournal@gmail.com). Aufbewahrt höchstens bis 12 Monate nach
+  Ende der Testphase, auf Wunsch früher gelöscht.
+- **Cloud:** Liegt der Datenordner in OneDrive, Google Drive oder Dropbox, liegen die Daten zusätzlich beim Anbieter (USA).
+
+Die vollständige Datenschutzerklärung steht im Programm unter **⚙ Einstellungen → Programm** und unter **Hilfe & Quellen → Datenschutz**.
+
 ## Hinweis
 
 Das Hofjournal ist ein Hilfsmittel ohne Gewähr – massgebend sind die offiziellen Vorgaben.
-Der vollständige Text steht im [Haftungshinweis](HAFTUNG.md) und im Programm unter Einstellungen → Über.
+Der vollständige Text steht im [Haftungshinweis](HAFTUNG.md) und im Programm unter ⚙ Einstellungen → Programm.
+
+© Lukas Wanner. Alle Rechte vorbehalten. Kostenlose Nutzung erlaubt.
 
 In diesem Repository liegen nur die Setup-Dateien, kein Quellcode.
