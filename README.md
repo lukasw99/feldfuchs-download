@@ -46,7 +46,7 @@ Fehler, Fragen und Wünsche am einfachsten direkt im Hofjournal melden: **Hilfe 
 
 - **Auf GitHub melden** – öffnet das passende Formular im privaten Repository für Rückmeldungen
   ([lukasw99/hofjournal-rueckmeldungen](https://github.com/lukasw99/hofjournal-rueckmeldungen/issues)), schon ausgefüllt mit Version, Seite, Windows-Version
-  und Bildschirmgrösse. Dafür braucht es ein kostenloses GitHub-Konto und eine Einladung – bitte bei Lukas bzw. per Mail anfragen.
+  und Bildschirmgrösse. Dafür braucht es ein kostenloses GitHub-Konto und eine Einladung – bitte per Mail anfragen.
 - **Per Mail senden** – öffnet dein Mailprogramm mit den gleichen Angaben an **[hofjournal@gmail.com](mailto:hofjournal@gmail.com)**.
   Ohne Mailprogramm: «Text kopieren» und in eine Mail einfügen.
 
