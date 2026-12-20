@@ -63,7 +63,7 @@ automatisch Betriebsdaten mit – nur das, was du ins Fenster schreibst, und die
   Kulturkatalogs beim Bund; einmal am Tag die Update-Prüfung hier bei GitHub (ohne Daten, abschaltbar).
 - **Rückmeldungen** nur, wenn du sie selbst schickst. GitHub (Microsoft) und Gmail (Google) sind Dienste aus den USA;
   die Übermittlung stützt sich auf das Swiss-US Data Privacy Framework (beide Firmen nehmen teil).
-  Verantwortlich: Lukas Wanner, [hofjournal@gmail.com](mailto:hofjournal@gmail.com). Aufbewahrt höchstens bis 12 Monate nach
+  Kontakt: [hofjournal@gmail.com](mailto:hofjournal@gmail.com). Aufbewahrt höchstens bis 12 Monate nach
   Ende der Testphase, auf Wunsch früher gelöscht.
 - **Cloud:** Liegt der Datenordner in OneDrive, Google Drive oder Dropbox, liegen die Daten zusätzlich beim Anbieter (USA).
 
